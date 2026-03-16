@@ -1,0 +1,18 @@
+{
+  "artists": [
+    {
+      "id": "andy-warhol",
+      "name": "Andy Warhol",
+      "followers": 125000,
+      "artworks_for_sale": 8,
+      "avg_price_usd": 95000
+    },
+    {
+      "id": "yayoi-kusama",
+      "name": "Yayoi Kusama",
+      "followers": 98000,
+      "artworks_for_sale": 12,
+      "avg_price_usd": 76000
+    }
+  ]
+}
